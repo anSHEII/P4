@@ -1,2 +1,1 @@
-Permite registrar conductores, pasajeros y vehículos; publicar y buscar viajes; reservar asientos y calificar usuarios. 
-Funciona desde una interfaz de consola y ofrece datos de ejemplo para probar sus funcionalidades.
+It allows you to register drivers, passengers, and vehicles; post and search for rides; reserve seats; and rate users. It runs from a console interface and provides sample data to test its features.
